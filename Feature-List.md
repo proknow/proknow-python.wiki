@@ -548,27 +548,27 @@
     <tr>
       <td>Create a collection scorecard.<br>
         <code>POST&nbsp;/collections/:id/metrics/sets</code></td>
-      <td>:alarm_clock: In Progress (v0.7.0)</td>
+      <td>:heavy_check_mark:&nbsp;v0.7.0</td>
     </tr>
     <tr>
       <td>Get a collection scorecard.<br>
         <code>GET&nbsp;/collections/:id/metrics/sets/:msid</code></td>
-      <td>:alarm_clock: In Progress (v0.7.0)</td>
+      <td>:heavy_check_mark:&nbsp;v0.7.0</td>
     </tr>
     <tr>
       <td>Query collection scorecards.<br>
         <code>GET&nbsp;/collections/:id/metrics/sets</code></td>
-      <td>:alarm_clock: In Progress (v0.7.0)</td>
+      <td>:heavy_check_mark:&nbsp;v0.7.0</td>
     </tr>
     <tr>
       <td>Delete a collection scorecard.<br>
         <code>DELETE&nbsp;/collections/:id/metrics/sets/:msid</code></td>
-      <td>:alarm_clock: In Progress (v0.7.0)</td>
+      <td>:heavy_check_mark:&nbsp;v0.7.0</td>
     </tr>
     <tr>
       <td>Update a collection scorecard.<br>
         <code>PUT&nbsp;/collections/:id/metrics/sets/:msid</code></td>
-      <td>:alarm_clock: In Progress (v0.7.0)</td>
+      <td>:heavy_check_mark:&nbsp;v0.7.0</td>
     </tr>
   </tbody>
 </table>
