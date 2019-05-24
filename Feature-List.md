@@ -44,30 +44,33 @@
 <table>
   <thead>
     <tr>
-      <th>Route</th>
-      <th>Description</th>
+      <th>Description/Route</th>
       <th>Status</th>
     </tr>
   </thead>
   <tbody>
     <tr>
-      <td><code>POST&nbsp;/workspaces</code></td>
-      <td>Create a workspace.</td>
+      <td>Create a workspace.<br>
+        <code>POST&nbsp;/workspaces</code>
+      </td>
       <td>:heavy_check_mark:&nbsp;v0.1.0</td>
     </tr>
     <tr>
-      <td><code>DELETE&nbsp;/workspaces/:id</code></td>
-      <td>Delete a workspace.</td>
+      <td>Delete a workspace.<br>
+        <code>DELETE&nbsp;/workspaces/:id</code>
+      </td>
       <td>:heavy_check_mark:&nbsp;v0.1.0</td>
     </tr>
     <tr>
-      <td><code>GET&nbsp;/workspaces</code></td>
-      <td>Query workspaces.</td>
+      <td>Query workspaces.<br>
+        <code>GET&nbsp;/workspaces</code>
+      </td>
       <td>:heavy_check_mark:&nbsp;v0.1.0</td>
     </tr>
     <tr>
-      <td><code>PUT&nbsp;/workspaces/:id</code></td>
-      <td>Update a workspace.</td>
+      <td>Update a workspace.<br>
+        <code>PUT&nbsp;/workspaces/:id</code>
+      </td>
       <td>:heavy_check_mark:&nbsp;v0.1.0</td>
     </tr>
   </tbody>
@@ -78,35 +81,33 @@
 <table>
   <thead>
     <tr>
-      <th>Route</th>
-      <th>Description</th>
+      <th>Description/Route</th>
       <th>Status</th>
     </tr>
   </thead>
   <tbody>
     <tr>
-      <td><code>POST&nbsp;/roles</code></td>
-      <td>Create a role.</td>
+      <td>Create a role.<br>
+        <code>POST&nbsp;/roles</code></td>
       <td>:heavy_check_mark:&nbsp;v0.1.0</td>
     </tr>
     <tr>
-      <td><code>DELETE&nbsp;/roles/:id</code></td>
-      <td>Delete a role.</td>
+      <td>Delete a role.<br>
+        <code>DELETE&nbsp;/roles/:id</code></td>
       <td>:heavy_check_mark:&nbsp;v0.1.0</td>
     </tr>
     <tr>
-      <td><code>GET&nbsp;/roles/:id</code></td>
-      <td>Get a role.</td>
+      <td>Get a role.<br>
+        <code>GET&nbsp;/roles/:id</code></td>
       <td>:heavy_check_mark:&nbsp;v0.1.0</td>
     </tr>
     <tr>
-      <td><code>GET&nbsp;/roles</code></td>
-      <td>Query roles.</td>
+      <td>Query roles.<br><code>GET&nbsp;/roles</code></td>
       <td>:heavy_check_mark:&nbsp;v0.1.0</td>
     </tr>
     <tr>
-      <td><code>PUT&nbsp;/roles/:id</code></td>
-      <td>Update a role.</td>
+      <td>Update a role.<br>
+        <code>PUT&nbsp;/roles/:id</code></td>
       <td>:heavy_check_mark:&nbsp;v0.1.0</td>
     </tr>
   </tbody>
@@ -117,35 +118,31 @@
 <table>
   <thead>
     <tr>
-      <th>Route</th>
-      <th>Description</th>
+      <th>Description/Route</th>
       <th>Status</th>
     </tr>
   </thead>
   <tbody>
     <tr>
-      <td><code>POST&nbsp;/users</code></td>
-      <td>Create a user.</td>
+      <td>Create a user.<br><code>POST&nbsp;/users</code></td>
       <td>:heavy_check_mark:&nbsp;v0.1.0</td>
     </tr>
     <tr>
-      <td><code>DELETE&nbsp;/users/:id</code></td>
-      <td>Delete a user.</td>
+      <td>Delete a user.<br>
+        <code>DELETE&nbsp;/users/:id</code></td>
       <td>:heavy_check_mark:&nbsp;v0.1.0</td>
     </tr>
     <tr>
-      <td><code>GET&nbsp;/users/:id</code></td>
-      <td>Get a user.</td>
+      <td>Get a user.<br><code>GET&nbsp;/users/:id</code></td>
       <td>:heavy_check_mark:&nbsp;v0.1.0</td>
     </tr>
     <tr>
-      <td><code>GET&nbsp;/users</code></td>
-      <td>Query users.</td>
+      <td>Query users.<br><code>GET&nbsp;/users</code></td>
       <td>:heavy_check_mark:&nbsp;v0.1.0</td>
     </tr>
     <tr>
-      <td><code>PUT&nbsp;/users/:id</code></td>
-      <td>Update a user.</td>
+      <td>Update a user.<br>
+        <code>PUT&nbsp;/users/:id</code></td>
       <td>:heavy_check_mark:&nbsp;v0.1.0</td>
     </tr>
   </tbody>
@@ -158,34 +155,33 @@
 <table>
   <thead>
     <tr>
-      <th>Route</th>
-      <th>Description</th>
+      <th>Description/Route</th>
       <th>Status</th>
     </tr>
   </thead>
     <tr>
-      <td><code>POST&nbsp;/metrics/custom</code></td>
-      <td>Create a custom metric.</td>
+      <td>Create a custom metric.<br>
+        <code>POST&nbsp;/metrics/custom</code></td>
       <td>:heavy_check_mark:&nbsp;v0.2.0</td>
     </tr>
     <tr>
-      <td><code>GET&nbsp;/metrics/custom</code></td>
-      <td>Query custom metrics.</td>
+      <td>Query custom metrics.<br>
+        <code>GET&nbsp;/metrics/custom</code></td>
       <td>:heavy_check_mark:&nbsp;v0.2.0</td>
     </tr>
     <tr>
-      <td><code>GET&nbsp;/metrics/custom/:id</code></td>
-      <td>Get a custom metric.</td>
+      <td>Get a custom metric.<br>
+        <code>GET&nbsp;/metrics/custom/:id</code></td>
       <td>:heavy_check_mark:&nbsp;v0.2.0</td>
     </tr>
     <tr>
-      <td><code>DELETE&nbsp;/metrics/custom/:id</code></td>
-      <td>Delete a custom metric.</td>
+      <td>Delete a custom metric.<br>
+        <code>DELETE&nbsp;/metrics/custom/:id</code></td>
       <td>:heavy_check_mark:&nbsp;v0.2.0</td>
     </tr>
     <tr>
-      <td><code>PUT&nbsp;/metrics/custom/:id</code></td>
-      <td>Updates a custom metric.</td>
+      <td>Updates a custom metric.<br>
+        <code>PUT&nbsp;/metrics/custom/:id</code></td>
       <td>:heavy_check_mark:&nbsp;v0.2.0</td>
     </tr>
   </tbody>
@@ -196,34 +192,33 @@
 <table>
   <thead>
     <tr>
-      <th>Route</th>
-      <th>Description</th>
+      <th>Description/Route</th>
       <th>Status</th>
     </tr>
   </thead>
     <tr>
-      <td><code>POST&nbsp;/metrics/templates</code></td>
-      <td>Create an organization scorecard template.</td>
+      <td>Create an organization scorecard template.<br>
+        <code>POST&nbsp;/metrics/templates</code></td>
       <td>:x:&nbsp;Not&nbsp;Implemented</td>
     </tr>
     <tr>
-      <td><code>GET&nbsp;/metrics/templates</code></td>
-      <td>Query organization scorecard templates.</td>
+      <td>Query organization scorecard templates.<br>
+        <code>GET&nbsp;/metrics/templates</code></td>
       <td>:x:&nbsp;Not&nbsp;Implemented</td>
     </tr>
     <tr>
-      <td><code>GET&nbsp;/metrics/templates/:msid</code></td>
-      <td>Get an organization scorecard template.</td>
+      <td>Get an organization scorecard template.<br>
+        <code>GET&nbsp;/metrics/templates/:msid</code></td>
       <td>:x:&nbsp;Not&nbsp;Implemented</td>
     </tr>
     <tr>
-      <td><code>DELETE&nbsp;/metrics/templates/:msid</code></td>
-      <td>Delete an organization scorecard template.</td>
+      <td>Delete an organization scorecard template.<br>
+        <code>DELETE&nbsp;/metrics/templates/:msid</code></td>
       <td>:x:&nbsp;Not&nbsp;Implemented</td>
     </tr>
     <tr>
-      <td><code>PUT&nbsp;/metrics/templates/:msid</code></td>
-      <td>Updates an organization scorecard template.</td>
+      <td>Updates an organization scorecard template.<br>
+        <code>PUT&nbsp;/metrics/templates/:msid</code></td>
       <td>:x:&nbsp;Not&nbsp;Implemented</td>
     </tr>
   </tbody>
@@ -234,24 +229,23 @@
 <table>
   <thead>
     <tr>
-      <th>Route</th>
-      <th>Description</th>
+      <th>Description/Route</th>
       <th>Status</th>
     </tr>
   </thead>
     <tr>
-      <td><code>POST&nbsp;/metrics/objectives</code></td>
-      <td>Create an organization metric objective.</td>
+      <td>Create an organization metric objective.<br>
+        <code>POST&nbsp;/metrics/objectives</code></td>
       <td>:x:&nbsp;Not&nbsp;Implemented</td>
     </tr>
     <tr>
-      <td><code>GET&nbsp;/metrics/objectives</code></td>
-      <td>Query organization metric objectives.</td>
+      <td>Query organization metric objectives.<br>
+        <code>GET&nbsp;/metrics/objectives</code></td>
       <td>:x:&nbsp;Not&nbsp;Implemented</td>
     </tr>
     <tr>
-      <td><code>DELETE&nbsp;/metrics/objectives/:id</code></td>
-      <td>Delete an organization metric objectives.</td>
+      <td>Delete an organization metric objectives.<br>
+        <code>DELETE&nbsp;/metrics/objectives/:id</code></td>
       <td>:x:&nbsp;Not&nbsp;Implemented</td>
     </tr>
   </tbody>
@@ -262,29 +256,28 @@
 <table>
   <thead>
     <tr>
-      <th>Route</th>
-      <th>Description</th>
+      <th>Description/Route</th>
       <th>Status</th>
     </tr>
   </thead>
     <tr>
-      <td><code>POST&nbsp;/renaming/search</code></td>
-      <td>Perform a renaming rule search.</td>
+      <td>Perform a renaming rule search.<br>
+        <code>POST&nbsp;/renaming/search</code></td>
       <td>:x:&nbsp;Not&nbsp;Implemented</td>
     </tr>
     <tr>
-      <td><code>GET&nbsp;/renaming/rules</code></td>
-      <td>Query renaming rules.</td>
+      <td>Query renaming rules.<br>
+        <code>GET&nbsp;/renaming/rules</code></td>
       <td>:x:&nbsp;Not&nbsp;Implemented</td>
     </tr>
     <tr>
-      <td><code>PUT&nbsp;/renaming/rules</code></td>
-      <td>Update renaming rules.</td>
+      <td>Update renaming rules.<br>
+        <code>PUT&nbsp;/renaming/rules</code></td>
       <td>:x:&nbsp;Not&nbsp;Implemented</td>
     </tr>
     <tr>
-      <td><code>POST&nbsp;/renaming/rules/:id/exec</code></td>
-      <td>Execute a renaming rule.</td>
+      <td>Execute a renaming rule.<br>
+        <code>POST&nbsp;/renaming/rules/:id/exec</code></td>
       <td>:x:&nbsp;Not&nbsp;Implemented</td>
     </tr>
   </tbody>
@@ -295,34 +288,33 @@
 <table>
   <thead>
     <tr>
-      <th>Route</th>
-      <th>Description</th>
+      <th>Description/Route</th>
       <th>Status</th>
     </tr>
   </thead>
     <tr>
-      <td><code>POST&nbsp;/checklists/workflows</code></td>
-      <td>Create an organization workflow.</td>
+      <td>Create an organization workflow.<br>
+        <code>POST&nbsp;/checklists/workflows</code></td>
       <td>:x:&nbsp;Not&nbsp;Implemented</td>
     </tr>
     <tr>
-      <td><code>GET&nbsp;/checklists/workflows</code></td>
-      <td>Query organization workflows.</td>
+      <td>Query organization workflows.<br>
+        <code>GET&nbsp;/checklists/workflows</code></td>
       <td>:x:&nbsp;Not&nbsp;Implemented</td>
     </tr>
     <tr>
-      <td><code>PUT&nbsp;/checklists/workflows/:id</code></td>
-      <td>Update an organization workflow.</td>
+      <td>Update an organization workflow.<br>
+        <code>PUT&nbsp;/checklists/workflows/:id</code></td>
       <td>:x:&nbsp;Not&nbsp;Implemented</td>
     </tr>
     <tr>
-      <td><code>DELETE&nbsp;/checklists/workflows/:id</code></td>
-      <td>Delete an organization workflow.</td>
+      <td>Delete an organization workflow.<br>
+        <code>DELETE&nbsp;/checklists/workflows/:id</code></td>
       <td>:x:&nbsp;Not&nbsp;Implemented</td>
     </tr>
     <tr>
-      <td><code>GET&nbsp;/checklists/workflows/:id/patients/checklists</code></td>
-      <td>Query patient checklists within a workflow.</td>
+      <td>Query patient checklists within a workflow.<br>
+        <code>GET&nbsp;/checklists/workflows/:id/patients/checklists</code></td>
       <td>:x:&nbsp;Not&nbsp;Implemented</td>
     </tr>
   </tbody>
@@ -333,29 +325,28 @@
 <table>
   <thead>
     <tr>
-      <th>Route</th>
-      <th>Description</th>
+      <th>Description/Route</th>
       <th>Status</th>
     </tr>
   </thead>
     <tr>
-      <td><code>POST&nbsp;/checklists/templates</code></td>
-      <td>Create an organization checklist template.</td>
+      <td>Create an organization checklist template.<br>
+        <code>POST&nbsp;/checklists/templates</code></td>
       <td>:x:&nbsp;Not&nbsp;Implemented</td>
     </tr>
     <tr>
-      <td><code>GET&nbsp;/checklists/templates</code></td>
-      <td>Query organization checklist templates.</td>
+      <td>Query organization checklist templates.<br>
+        <code>GET&nbsp;/checklists/templates</code></td>
       <td>:x:&nbsp;Not&nbsp;Implemented</td>
     </tr>
     <tr>
-      <td><code>PUT&nbsp;/checklists/templates/:id</code></td>
-      <td>Update an organization checklist template.</td>
+      <td>Update an organization checklist template.<br>
+        <code>PUT&nbsp;/checklists/templates/:id</code></td>
       <td>:x:&nbsp;Not&nbsp;Implemented</td>
     </tr>
     <tr>
-      <td><code>DELETE&nbsp;/checklists/templates/:id</code></td>
-      <td>Delete an organization checklist template.</td>
+      <td>Delete an organization checklist template.<br>
+        <code>DELETE&nbsp;/checklists/templates/:id</code></td>
       <td>:x:&nbsp;Not&nbsp;Implemented</td>
     </tr>
   </tbody>
@@ -368,44 +359,43 @@
 <table>
   <thead>
     <tr>
-      <th>Route</th>
-      <th>Description</th>
+      <th>Description/Route</th>
       <th>Status</th>
     </tr>
   </thead>
     <tr>
-      <td><code>POST&nbsp;/collections</code></td>
-      <td>Create a collection.</td>
+      <td>Create a collection.<br>
+        <code>POST&nbsp;/collections</code></td>
       <td>:heavy_check_mark:&nbsp;v0.4.0</td>
     </tr>
     <tr>
-      <td><code>GET&nbsp;/collections</code></td>
-      <td>Query collections.</td>
+      <td>Query collections.<br>
+        <code>GET&nbsp;/collections</code></td>
       <td>:heavy_check_mark:&nbsp;v0.4.0</td>
     </tr>
     <tr>
-      <td><code>GET&nbsp;/collections/:id</code></td>
-      <td>Get a collection.</td>
+      <td>Get a collection.<br>
+        <code>GET&nbsp;/collections/:id</code></td>
       <td>:heavy_check_mark:&nbsp;v0.4.0</td>
     </tr>
     <tr>
-      <td><code>DELETE&nbsp;/collections/:id</code></td>
-      <td>Delete a collection.</td>
+      <td>Delete a collection.<br>
+        <code>DELETE&nbsp;/collections/:id</code></td>
       <td>:heavy_check_mark:&nbsp;v0.4.0</td>
     </tr>
     <tr>
-      <td><code>PUT&nbsp;/collections/:id</code></td>
-      <td>Update a collection.</td>
+      <td>Update a collection.<br>
+        <code>PUT&nbsp;/collections/:id</code></td>
       <td>:heavy_check_mark:&nbsp;v0.4.0</td>
     </tr>
     <tr>
-      <td><code>PATCH&nbsp;/collections/:id/workspaces</code></td>
-      <td>Update workspaces for a collection.</td>
+      <td>Update workspaces for a collection.<br>
+        <code>PATCH&nbsp;/collections/:id/workspaces</code></td>
       <td>:x:&nbsp;Not&nbsp;Implemented</td>
     </tr>
     <tr>
-      <td><code>GET&nbsp;/collections/:id/analysis/:tag</code></td>
-      <td>Get analysis data for a collection.</td>
+      <td>Get analysis data for a collection.<br>
+        <code>GET&nbsp;/collections/:id/analysis/:tag</code></td>
       <td>:x:&nbsp;Not&nbsp;Implemented</td>
     </tr>
   </tbody>
@@ -416,24 +406,23 @@
 <table>
   <thead>
     <tr>
-      <th>Route</th>
-      <th>Description</th>
+      <th>Description/Route</th>
       <th>Status</th>
     </tr>
   </thead>
     <tr>
-      <td><code>GET&nbsp;/collections/:id/patients</code></td>
-      <td>Query patients for a collection.</td>
+      <td>Query patients for a collection.<br>
+        <code>GET&nbsp;/collections/:id/patients</code></td>
       <td>:heavy_check_mark:&nbsp;v0.4.0</td>
     </tr>
     <tr>
-      <td><code>DELETE&nbsp;/collections/:id/workspaces/:wid/patients</code></td>
-      <td>Delete patients from a collection.</td>
+      <td>Delete patients from a collection.<br>
+        <code>DELETE&nbsp;/collections/:id/workspaces/:wid/patients</code></td>
       <td>:heavy_check_mark:&nbsp;v0.4.0</td>
     </tr>
     <tr>
-      <td><code>PUT&nbsp;/collections/:id/workspaces/:wid/patients</code></td>
-      <td>Add patients to a collection.</td>
+      <td>Add patients to a collection.<br>
+        <code>PUT&nbsp;/collections/:id/workspaces/:wid/patients</code></td>
       <td>:heavy_check_mark:&nbsp;v0.4.0</td>
     </tr>
   </tbody>
@@ -444,19 +433,18 @@
 <table>
   <thead>
     <tr>
-      <th>Route</th>
-      <th>Description</th>
+      <th>Description/Route</th>
       <th>Status</th>
     </tr>
   </thead>
     <tr>
-      <td><code>GET&nbsp;/collections/:id/rois</code></td>
-      <td>Query ROIs observed in collection.</td>
+      <td>Query ROIs observed in collection.<br>
+        <code>GET&nbsp;/collections/:id/rois</code></td>
       <td>:x:&nbsp;Not&nbsp;Implemented</td>
     </tr>
     <tr>
-      <td><code>GET&nbsp;/collections/:id/rois/patients</code></td>
-      <td>Query patients in collection with specified ROI.</td>
+      <td>Query patients in collection with specified ROI.<br>
+        <code>GET&nbsp;/collections/:id/rois/patients</code></td>
       <td>:x:&nbsp;Not&nbsp;Implemented</td>
     </tr>
   </tbody>
@@ -467,29 +455,28 @@
 <table>
   <thead>
     <tr>
-      <th>Route</th>
-      <th>Description</th>
+      <th>Description/Route</th>
       <th>Status</th>
     </tr>
   </thead>
     <tr>
-      <td><code>GET&nbsp;/collections/:id/metrics/computed</code></td>
-      <td>Query computed metrics across collection.</td>
+      <td>Query computed metrics across collection.<br>
+        <code>GET&nbsp;/collections/:id/metrics/computed</code></td>
       <td>:x:&nbsp;Not&nbsp;Implemented</td>
     </tr>
     <tr>
-      <td><code>GET&nbsp;/collections/:id/metrics/computed/values</code></td>
-      <td>Query computed metric values across collection.</td>
+      <td>Query computed metric values across collection.<br>
+        <code>GET&nbsp;/collections/:id/metrics/computed/values</code></td>
       <td>:x:&nbsp;Not&nbsp;Implemented</td>
     </tr>
     <tr>
-      <td><code>PUT&nbsp;/collections/:id/metrics/computed</code></td>
-      <td>Adds computed metrics across collection.</td>
+      <td>Adds computed metrics across collection.<br>
+        <code>PUT&nbsp;/collections/:id/metrics/computed</code></td>
       <td>:x:&nbsp;Not&nbsp;Implemented</td>
     </tr>
     <tr>
-      <td><code>DELETE&nbsp;/collections/:id/metrics/computed</code></td>
-      <td>Removes computed metrics across collection.</td>
+      <td>Removes computed metrics across collection.<br>
+        <code>DELETE&nbsp;/collections/:id/metrics/computed</code></td>
       <td>:x:&nbsp;Not&nbsp;Implemented</td>
     </tr>
   </tbody>
@@ -500,19 +487,18 @@
 <table>
   <thead>
     <tr>
-      <th>Route</th>
-      <th>Description</th>
+      <th>Description/Route</th>
       <th>Status</th>
     </tr>
   </thead>
     <tr>
-      <td><code>GET&nbsp;/collections/:id/metrics/custom</code></td>
-      <td>Query custom metrics across collection.</td>
+      <td>Query custom metrics across collection.<br>
+        <code>GET&nbsp;/collections/:id/metrics/custom</code></td>
       <td>:x:&nbsp;Not&nbsp;Implemented</td>
     </tr>
     <tr>
-      <td><code>GET&nbsp;/collections/:id/metrics/custom/values</code></td>
-      <td>Query custom metric values across collection.</td>
+      <td>Query custom metric values across collection.<br>
+        <code>GET&nbsp;/collections/:id/metrics/custom/values</code></td>
       <td>:x:&nbsp;Not&nbsp;Implemented</td>
     </tr>
   </tbody>
@@ -523,29 +509,28 @@
 <table>
   <thead>
     <tr>
-      <th>Route</th>
-      <th>Description</th>
+      <th>Description/Route</th>
       <th>Status</th>
     </tr>
   </thead>
     <tr>
-      <td><code>POST&nbsp;/collections/:id/bookmarks</code></td>
-      <td>Create a collection bookmark.</td>
+      <td>Create a collection bookmark.<br>
+        <code>POST&nbsp;/collections/:id/bookmarks</code></td>
       <td>:x:&nbsp;Not&nbsp;Implemented</td>
     </tr>
     <tr>
-      <td><code>GET&nbsp;/collections/:id/bookmarks</code></td>
-      <td>Query collection bookmarks.</td>
+      <td>Query collection bookmarks.<br>
+        <code>GET&nbsp;/collections/:id/bookmarks</code></td>
       <td>:x:&nbsp;Not&nbsp;Implemented</td>
     </tr>
     <tr>
-      <td><code>DELETE&nbsp;/collections/:id/bookmarks/:bid</code></td>
-      <td>Delete a collection bookmark.</td>
+      <td>Delete a collection bookmark.<br>
+        <code>DELETE&nbsp;/collections/:id/bookmarks/:bid</code></td>
       <td>:x:&nbsp;Not&nbsp;Implemented</td>
     </tr>
     <tr>
-      <td><code>PUT&nbsp;/collections/:id/bookmarks/:bid</code></td>
-      <td>Update a collection bookmark.</td>
+      <td>Update a collection bookmark.<br>
+        <code>PUT&nbsp;/collections/:id/bookmarks/:bid</code></td>
       <td>:x:&nbsp;Not&nbsp;Implemented</td>
     </tr>
   </tbody>
@@ -556,34 +541,33 @@
 <table>
   <thead>
     <tr>
-      <th>Route</th>
-      <th>Description</th>
+      <th>Description/Route</th>
       <th>Status</th>
     </tr>
   </thead>
     <tr>
-      <td><code>POST&nbsp;/collections/:id/metrics/sets</code></td>
-      <td>Create a collection scorecard.</td>
+      <td>Create a collection scorecard.<br>
+        <code>POST&nbsp;/collections/:id/metrics/sets</code></td>
       <td>:alarm_clock: In Progress (v0.7.0)</td>
     </tr>
     <tr>
-      <td><code>GET&nbsp;/collections/:id/metrics/sets/:msid</code></td>
-      <td>Get a collection scorecard.</td>
+      <td>Get a collection scorecard.<br>
+        <code>GET&nbsp;/collections/:id/metrics/sets/:msid</code></td>
       <td>:alarm_clock: In Progress (v0.7.0)</td>
     </tr>
     <tr>
-      <td><code>GET&nbsp;/collections/:id/metrics/sets</code></td>
-      <td>Query collection scorecards.</td>
+      <td>Query collection scorecards.<br>
+        <code>GET&nbsp;/collections/:id/metrics/sets</code></td>
       <td>:alarm_clock: In Progress (v0.7.0)</td>
     </tr>
     <tr>
-      <td><code>DELETE&nbsp;/collections/:id/metrics/sets/:msid</code></td>
-      <td>Delete a collection scorecard.</td>
+      <td>Delete a collection scorecard.<br>
+        <code>DELETE&nbsp;/collections/:id/metrics/sets/:msid</code></td>
       <td>:alarm_clock: In Progress (v0.7.0)</td>
     </tr>
     <tr>
-      <td><code>PUT&nbsp;/collections/:id/metrics/sets/:msid</code></td>
-      <td>Update a collection scorecard.</td>
+      <td>Update a collection scorecard.<br>
+        <code>PUT&nbsp;/collections/:id/metrics/sets/:msid</code></td>
       <td>:alarm_clock: In Progress (v0.7.0)</td>
     </tr>
   </tbody>
@@ -596,59 +580,58 @@
 <table>
   <thead>
     <tr>
-      <th>Route</th>
-      <th>Description</th>
+      <th>Description/Route</th>
       <th>Status</th>
     </tr>
   </thead>
     <tr>
-      <td><code>POST&nbsp;/workspaces/:wid/patients</code></td>
-      <td>Create a patient.</td>
+      <td>Create a patient.<br>
+        <code>POST&nbsp;/workspaces/:wid/patients</code></td>
       <td>:heavy_check_mark:&nbsp;v0.2.0</td>
     </tr>
     <tr>
-      <td><code>GET&nbsp;/workspaces/:wid/patients</code></td>
-      <td>Query patients.</td>
+      <td>Query patients.<br>
+        <code>GET&nbsp;/workspaces/:wid/patients</code></td>
       <td>:heavy_check_mark:&nbsp;v0.2.0</td>
     </tr>
     <tr>
-      <td><code>GET&nbsp;/workspaces/:wid/patients/:id</code></td>
-      <td>Get a patient.</td>
+      <td>Get a patient.<br>
+        <code>GET&nbsp;/workspaces/:wid/patients/:id</code></td>
       <td>:heavy_check_mark:&nbsp;v0.2.0</td>
     </tr>
     <tr>
-      <td><code>DELETE&nbsp;/workspaces/:wid/patients/:id</code></td>
-      <td>Delete a patient.</td>
+      <td>Delete a patient.<br>
+        <code>DELETE&nbsp;/workspaces/:wid/patients/:id</code></td>
       <td>:heavy_check_mark:&nbsp;v0.2.0</td>
     </tr>
     <tr>
-      <td><code>PUT&nbsp;/workspaces/:wid/patients/:id</code></td>
-      <td>Update a patient.</td>
+      <td>Update a patient.<br>
+        <code>PUT&nbsp;/workspaces/:wid/patients/:id</code></td>
       <td>:heavy_check_mark:&nbsp;v0.2.0</td>
     </tr>
     <tr>
-      <td><code>PATCH&nbsp;/workspaces/:wid/patients/metadata</code></td>
-      <td>Update patient metadata.</td>
+      <td>Update patient metadata.<br>
+        <code>PATCH&nbsp;/workspaces/:wid/patients/metadata</code></td>
       <td>:heavy_check_mark:&nbsp;v0.2.0</td>
     </tr>
     <tr>
-      <td><code>GET&nbsp;/workspaces/:wid/patients/:id/state</code></td>
-      <td>Get patient state.</td>
+      <td>Get patient state.<br>
+        <code>GET&nbsp;/workspaces/:wid/patients/:id/state</code></td>
       <td>:x:&nbsp;Not&nbsp;Implemented</td>
     </tr>
     <tr>
-      <td><code>POST&nbsp;/workspaces/:wid/patients/lookup</code></td>
-      <td>Lookup patients.</td>
+      <td>Lookup patients.<br>
+        <code>POST&nbsp;/workspaces/:wid/patients/lookup</code></td>
       <td>:heavy_check_mark:&nbsp;v0.2.0</td>
     </tr>
     <tr>
-      <td><code>PATCH&nbsp;/workspaces/:wid/patients/:id/collections</code></td>
-      <td>Update patient collections.</td>
+      <td>Update patient collections.<br>
+        <code>PATCH&nbsp;/workspaces/:wid/patients/:id/collections</code></td>
       <td>:x:&nbsp;Not&nbsp;Implemented</td>
     </tr>
     <tr>
-      <td><code>POST&nbsp;/workspaces/:wid/patients/:id/move</code></td>
-      <td>Move a patient.</td>
+      <td>Move a patient.<br>
+        <code>POST&nbsp;/workspaces/:wid/patients/:id/move</code></td>
       <td>:x:&nbsp;Not&nbsp;Implemented</td>
     </tr>
   </tbody>
@@ -659,34 +642,33 @@
 <table>
   <thead>
     <tr>
-      <th>Route</th>
-      <th>Description</th>
+      <th>Description/Route</th>
       <th>Status</th>
     </tr>
   </thead>
     <tr>
-      <td><code>POST&nbsp;/workspaces/:wid/patients/:id/checklists</code></td>
-      <td>Create a checklist for a patient.</td>
+      <td>Create a checklist for a patient.<br>
+        <code>POST&nbsp;/workspaces/:wid/patients/:id/checklists</code></td>
       <td>:x:&nbsp;Not&nbsp;Implemented</td>
     </tr>
     <tr>
-      <td><code>GET&nbsp;/workspaces/:wid/patients/:id/checklists</code></td>
-      <td>Query checklists for a patient.</td>
+      <td>Query checklists for a patient.<br>
+        <code>GET&nbsp;/workspaces/:wid/patients/:id/checklists</code></td>
       <td>:x:&nbsp;Not&nbsp;Implemented</td>
     </tr>
     <tr>
-      <td><code>GET&nbsp;/workspaces/:wid/patients/:id/checklists/:cid</code></td>
-      <td>Get a checklist for a patient.</td>
+      <td>Get a checklist for a patient.<br>
+        <code>GET&nbsp;/workspaces/:wid/patients/:id/checklists/:cid</code></td>
       <td>:x:&nbsp;Not&nbsp;Implemented</td>
     </tr>
     <tr>
-      <td><code>DELETE&nbsp;/workspaces/:wid/patients/:id/checklists/:cid</code></td>
-      <td>Delete a checklist for a patient.</td>
+      <td>Delete a checklist for a patient.<br>
+        <code>DELETE&nbsp;/workspaces/:wid/patients/:id/checklists/:cid</code></td>
       <td>:x:&nbsp;Not&nbsp;Implemented</td>
     </tr>
     <tr>
-      <td><code>PUT&nbsp;/workspaces/:wid/patients/:id/checklists/:cid/state/:sid</code></td>
-      <td>Update the checklist state for a patient.</td>
+      <td>Update the checklist state for a patient.<br>
+        <code>PUT&nbsp;/workspaces/:wid/patients/:id/checklists/:cid/state/:sid</code></td>
       <td>:x:&nbsp;Not&nbsp;Implemented</td>
     </tr>
   </tbody>
@@ -697,34 +679,33 @@
 <table>
   <thead>
     <tr>
-      <th>Route</th>
-      <th>Description</th>
+      <th>Description/Route</th>
       <th>Status</th>
     </tr>
   </thead>
     <tr>
-      <td><code>POST&nbsp;/workspaces/:wid/patients/:pid/checklists/:cid/items</code></td>
-      <td>Add an item to a patient checklist.</td>
+      <td>Add an item to a patient checklist.<br>
+        <code>POST&nbsp;/workspaces/:wid/patients/:pid/checklists/:cid/items</code></td>
       <td>:x:&nbsp;Not&nbsp;Implemented</td>
     </tr>
     <tr>
-      <td><code>PUT&nbsp;/workspaces/:wid/patients/:pid/checklists/:cid/items/:id</code></td>
-      <td>Update a patient checklist item.</td>
+      <td>Update a patient checklist item.<br>
+        <code>PUT&nbsp;/workspaces/:wid/patients/:pid/checklists/:cid/items/:id</code></td>
       <td>:x:&nbsp;Not&nbsp;Implemented</td>
     </tr>
     <tr>
-      <td><code>POST&nbsp;/workspaces/:wid/patients/:pid/checklists/:cid/items/update</code></td>
-      <td>Update patient checklist items in a batch.</td>
+      <td>Update patient checklist items in a batch.<br>
+        <code>POST&nbsp;/workspaces/:wid/patients/:pid/checklists/:cid/items/update</code></td>
       <td>:x:&nbsp;Not&nbsp;Implemented</td>
     </tr>
     <tr>
-      <td><code>POST&nbsp;/workspaces/:wid/patients/:pid/checklists/:cid/items/order</code></td>
-      <td>Order patient checklist items.</td>
+      <td>Order patient checklist items.<br>
+        <code>POST&nbsp;/workspaces/:wid/patients/:pid/checklists/:cid/items/order</code></td>
       <td>:x:&nbsp;Not&nbsp;Implemented</td>
     </tr>
     <tr>
-      <td><code>POST&nbsp;/workspaces/:wid/patients/:pid/checklists/:cid/items/delete</code></td>
-      <td>Delete patient checklist items.</td>
+      <td>Delete patient checklist items.<br>
+        <code>POST&nbsp;/workspaces/:wid/patients/:pid/checklists/:cid/items/delete</code></td>
       <td>:x:&nbsp;Not&nbsp;Implemented</td>
     </tr>
   </tbody>
@@ -735,29 +716,28 @@
 <table>
   <thead>
     <tr>
-      <th>Route</th>
-      <th>Description</th>
+      <th>Description/Route</th>
       <th>Status</th>
     </tr>
   </thead>
     <tr>
-      <td><code>POST&nbsp;/workspaces/:wid/patients/:id/notes</code></td>
-      <td>Create a patient note.</td>
+      <td>Create a patient note.<br>
+        <code>POST&nbsp;/workspaces/:wid/patients/:id/notes</code></td>
       <td>:x:&nbsp;Not&nbsp;Implemented</td>
     </tr>
     <tr>
-      <td><code>GET&nbsp;/workspaces/:wid/patients/:id/notes</code></td>
-      <td>Query patient notes.</td>
+      <td>Query patient notes.<br>
+        <code>GET&nbsp;/workspaces/:wid/patients/:id/notes</code></td>
       <td>:x:&nbsp;Not&nbsp;Implemented</td>
     </tr>
     <tr>
-      <td><code>PUT&nbsp;/workspaces/:wid/patients/:id/notes/:nid</code></td>
-      <td>Update a patient note.</td>
+      <td>Update a patient note.<br>
+        <code>PUT&nbsp;/workspaces/:wid/patients/:id/notes/:nid</code></td>
       <td>:x:&nbsp;Not&nbsp;Implemented</td>
     </tr>
     <tr>
-      <td><code>DELETE&nbsp;/workspaces/:wid/patients/:id/notes/:nid</code></td>
-      <td>Delete a patient note.</td>
+      <td>Delete a patient note.<br>
+        <code>DELETE&nbsp;/workspaces/:wid/patients/:id/notes/:nid</code></td>
       <td>:x:&nbsp;Not&nbsp;Implemented</td>
     </tr>
   </tbody>
@@ -768,34 +748,33 @@
 <table>
   <thead>
     <tr>
-      <th>Route</th>
-      <th>Description</th>
+      <th>Description/Route</th>
       <th>Status</th>
     </tr>
   </thead>
     <tr>
-      <td><code>POST&nbsp;/workspaces/:wid/patients/:id/documents/:name</code></td>
-      <td>Create a patient document.</td>
+      <td>Create a patient document.<br>
+        <code>POST&nbsp;/workspaces/:wid/patients/:id/documents/:name</code></td>
       <td>:x:&nbsp;Not&nbsp;Implemented</td>
     </tr>
     <tr>
-      <td><code>GET&nbsp;/workspaces/:wid/patients/:id/documents/:did/:name</code></td>
-      <td>Stream a patient document.</td>
+      <td>Stream a patient document.<br>
+        <code>GET&nbsp;/workspaces/:wid/patients/:id/documents/:did/:name</code></td>
       <td>:x:&nbsp;Not&nbsp;Implemented</td>
     </tr>
     <tr>
-      <td><code>GET&nbsp;/workspaces/:wid/patients/:id/documents</code></td>
-      <td>Query patient documents.</td>
+      <td>Query patient documents.<br>
+        <code>GET&nbsp;/workspaces/:wid/patients/:id/documents</code></td>
       <td>:x:&nbsp;Not&nbsp;Implemented</td>
     </tr>
     <tr>
-      <td><code>PUT&nbsp;/workspaces/:wid/patients/:id/documents/:did</code></td>
-      <td>Update a patient document.</td>
+      <td>Update a patient document.<br>
+        <code>PUT&nbsp;/workspaces/:wid/patients/:id/documents/:did</code></td>
       <td>:x:&nbsp;Not&nbsp;Implemented</td>
     </tr>
     <tr>
-      <td><code>DELETE&nbsp;/workspaces/:wid/patients/:id/documents/:did</code></td>
-      <td>Delete a patient document.</td>
+      <td>Delete a patient document.<br>
+        <code>DELETE&nbsp;/workspaces/:wid/patients/:id/documents/:did</code></td>
       <td>:x:&nbsp;Not&nbsp;Implemented</td>
     </tr>
   </tbody>
@@ -806,19 +785,18 @@
 <table>
   <thead>
     <tr>
-      <th>Route</th>
-      <th>Description</th>
+      <th>Description/Route</th>
       <th>Status</th>
     </tr>
   </thead>
     <tr>
-      <td><code>POST&nbsp;/workspaces/:wid/patients/copies</code></td>
-      <td>Create a patient copy operation.</td>
+      <td>Create a patient copy operation.<br>
+        <code>POST&nbsp;/workspaces/:wid/patients/copies</code></td>
       <td>:x:&nbsp;Not&nbsp;Implemented</td>
     </tr>
     <tr>
-      <td><code>GET&nbsp;/patients/copies/:id</code></td>
-      <td>Gets the result of a patient copy operation.</td>
+      <td>Gets the result of a patient copy operation.<br>
+        <code>GET&nbsp;/patients/copies/:id</code></td>
       <td>:x:&nbsp;Not&nbsp;Implemented</td>
     </tr>
   </tbody>
@@ -829,14 +807,13 @@
 <table>
   <thead>
     <tr>
-      <th>Route</th>
-      <th>Description</th>
+      <th>Description/Route</th>
       <th>Status</th>
     </tr>
   </thead>
     <tr>
-      <td><code>PUT&nbsp;/workspaces/:wid/studies/:id</code></td>
-      <td>Update a study.</td>
+      <td>Update a study.<br>
+        <code>PUT&nbsp;/workspaces/:wid/studies/:id</code></td>
       <td>:x:&nbsp;Not&nbsp;Implemented</td>
     </tr>
   </tbody>
@@ -847,44 +824,43 @@
 <table>
   <thead>
     <tr>
-      <th>Route</th>
-      <th>Description</th>
+      <th>Description/Route</th>
       <th>Status</th>
     </tr>
   </thead>
     <tr>
-      <td><code>POST&nbsp;/workspaces/:wid/uploads</code></td>
-      <td>Create an upload.</td>
+      <td>Create an upload.<br>
+        <code>POST&nbsp;/workspaces/:wid/uploads</code></td>
       <td>:heavy_check_mark:&nbsp;v0.3.0</td>
     </tr>
     <tr>
-      <td><code>GET&nbsp;/workspaces/:wid/uploads</code></td>
-      <td>Query uploads.</td>
+      <td>Query uploads.<br>
+        <code>GET&nbsp;/workspaces/:wid/uploads</code></td>
       <td>:heavy_check_mark:&nbsp;v0.3.0</td>
     </tr>
     <tr>
-      <td><code>DELETE&nbsp;/workspaces/:wid/uploads</code></td>
-      <td>Delete uploads.</td>
+      <td>Delete uploads.<br>
+        <code>DELETE&nbsp;/workspaces/:wid/uploads</code></td>
       <td>:heavy_check_mark:&nbsp;v0.3.0</td>
     </tr>
     <tr>
-      <td><code>DELETE&nbsp;/workspaces/:wid/uploads/:id</code></td>
-      <td>Delete an upload.</td>
+      <td>Delete an upload.<br>
+        <code>DELETE&nbsp;/workspaces/:wid/uploads/:id</code></td>
       <td>:heavy_check_mark:&nbsp;v0.3.0</td>
     </tr>
     <tr>
-      <td><code>POST&nbsp;/workspaces/:wid/uploads/resolve</code></td>
-      <td>Resolve conflicts in patient uploads.</td>
+      <td>Resolve conflicts in patient uploads.<br>
+        <code>POST&nbsp;/workspaces/:wid/uploads/resolve</code></td>
       <td>:x:&nbsp;Not&nbsp;Implemented</td>
     </tr>
     <tr>
-      <td><code>GET&nbsp;/uploads/chunks</code></td>
-      <td>Gets information about an upload chunk.</td>
+      <td>Gets information about an upload chunk.<br>
+        <code>GET&nbsp;/uploads/chunks</code></td>
       <td>:heavy_check_mark:&nbsp;v0.3.0</td>
     </tr>
     <tr>
-      <td><code>POST&nbsp;/uploads/chunks</code></td>
-      <td>Post an upload chunk.</td>
+      <td>Post an upload chunk.<br>
+        <code>POST&nbsp;/uploads/chunks</code></td>
       <td>:heavy_check_mark:&nbsp;v0.3.0</td>
     </tr>
   </tbody>
@@ -897,29 +873,28 @@
 <table>
   <thead>
     <tr>
-      <th>Route</th>
-      <th>Description</th>
+      <th>Description/Route</th>
       <th>Status</th>
     </tr>
   </thead>
     <tr>
-      <td><code>PUT&nbsp;/workspaces/:wid/entities/:id</code></td>
-      <td>Update an entity.</td>
+      <td>Update an entity.<br>
+        <code>PUT&nbsp;/workspaces/:wid/entities/:id</code></td>
       <td>:x:&nbsp;Not&nbsp;Implemented</td>
     </tr>
     <tr>
-      <td><code>PUT&nbsp;/workspaces/:wid/entities/:id/parent/:pid</code></td>
-      <td>Update an entity parent.</td>
+      <td>Update an entity parent.<br>
+        <code>PUT&nbsp;/workspaces/:wid/entities/:id/parent/:pid</code></td>
       <td>:x:&nbsp;Not&nbsp;Implemented</td>
     </tr>
     <tr>
-      <td><code>DELETE&nbsp;/workspaces/:wid/entities/:id</code></td>
-      <td>Delete an entity.</td>
+      <td>Delete an entity.<br>
+        <code>DELETE&nbsp;/workspaces/:wid/entities/:id</code></td>
       <td>:x:&nbsp;Not&nbsp;Implemented</td>
     </tr>
     <tr>
-      <td><code>PATCH&nbsp;/workspaces/:wid/entities</code></td>
-      <td>Update a batch of patients.</td>
+      <td>Update a batch of patients.<br>
+        <code>PATCH&nbsp;/workspaces/:wid/entities</code></td>
       <td>:x:&nbsp;Not&nbsp;Implemented</td>
     </tr>
   </tbody>
@@ -930,34 +905,28 @@
 <table>
   <thead>
     <tr>
-      <th>Route</th>
-      <th>Description</th>
+      <th>Description/Route</th>
       <th>Status</th>
     </tr>
   </thead>
     <tr>
-      <td><code>POST&nbsp;/workspaces/:wid/entities/:id/metrics/sets</code></td>
-      <td>Create an entity scorecard.</td>
+      <td>Create an entity scorecard.<br><code>POST&nbsp;/workspaces/:wid/entities/:id/metrics/sets</code></td>
       <td>:heavy_check_mark:&nbsp;v0.5.0</td>
     </tr>
     <tr>
-      <td><code>GET&nbsp;/workspaces/:wid/entities/:id/metrics/sets</code></td>
-      <td>Query entity scorecards.</td>
+      <td>Query entity scorecards.<br><code>GET&nbsp;/workspaces/:wid/entities/:id/metrics/sets</code></td>
       <td>:heavy_check_mark:&nbsp;v0.5.0</td>
     </tr>
     <tr>
-      <td><code>GET&nbsp;/workspaces/:wid/entities/:id/metrics/sets/:msid</code></td>
-      <td>Get an entity scorecard.</td>
+      <td>Get an entity scorecard.<br><code>GET&nbsp;/workspaces/:wid/entities/:id/metrics/sets/:msid</code></td>
       <td>:heavy_check_mark:&nbsp;v0.5.0</td>
     </tr>
     <tr>
-      <td><code>DELETE&nbsp;/workspaces/:wid/entities/:id/metrics/sets/:msid</code></td>
-      <td>Delete an entity scorecard.</td>
+      <td>Delete an entity scorecard.<br><code>DELETE&nbsp;/workspaces/:wid/entities/:id/metrics/sets/:msid</code></td>
       <td>:heavy_check_mark:&nbsp;v0.5.0</td>
     </tr>
     <tr>
-      <td><code>PUT&nbsp;/workspaces/:wid/entities/:id/metrics/sets/:msid</code></td>
-      <td>Update an entity scorecard.</td>
+      <td>Update an entity scorecard.<br><code>PUT&nbsp;/workspaces/:wid/entities/:id/metrics/sets/:msid</code></td>
       <td>:heavy_check_mark:&nbsp;v0.5.0</td>
     </tr>
   </tbody>
@@ -968,24 +937,23 @@
 <table>
   <thead>
     <tr>
-      <th>Route</th>
-      <th>Description</th>
+      <th>Description/Route</th>
       <th>Status</th>
     </tr>
   </thead>
     <tr>
-      <td><code>GET&nbsp;/workspaces/:wid/imagesets/:id</code></td>
-      <td>Get an image entity.</td>
+      <td>Get an image entity.<br>
+        <code>GET&nbsp;/workspaces/:wid/imagesets/:id</code></td>
       <td>:heavy_check_mark:&nbsp;v0.3.0</td>
     </tr>
     <tr>
-      <td><code>GET&nbsp;/workspaces/:wid/imagesets/:id/images/:iid/dicom</code></td>
-      <td>Stream a DICOM image.</td>
+      <td>Stream a DICOM image.<br>
+        <code>GET&nbsp;/workspaces/:wid/imagesets/:id/images/:iid/dicom</code></td>
       <td>:heavy_check_mark:&nbsp;v0.3.0</td>
     </tr>
     <tr>
-      <td><code>GET&nbsp;/imagesets/:id/images/:tag</code></td>
-      <td>Stream data for a DICOM image.</td>
+      <td>Stream data for a DICOM image.<br>
+        <code>GET&nbsp;/imagesets/:id/images/:tag</code></td>
       <td>:x:&nbsp;Not&nbsp;Implemented</td>
     </tr>
   </tbody>
@@ -996,25 +964,24 @@
 <table>
   <thead>
     <tr>
-      <th>Route</th>
-      <th>Description</th>
+      <th>Description/Route</th>
       <th>Status</th>
     </tr>
   </thead>
     <tr>
-      <td><code>POST&nbsp;/workspaces/:wid/structuresets</code></td>
-      <td>Create a structure set.</td>
+      <td>Create a structure set.<br>
+        <code>POST&nbsp;/workspaces/:wid/structuresets</code></td>
       <td>:heavy_check_mark:&nbsp;v0.6.0</td>
     </tr>
     <tr>
-      <td><code>GET&nbsp;/workspaces/:wid/structuresets/:id</code></td>
-      <td>Get a structure set.</td>
+      <td>Get a structure set.<br>
+        <code>GET&nbsp;/workspaces/:wid/structuresets/:id</code></td>
       <td>:heavy_check_mark:&nbsp;v0.3.0</td>
     </tr>
     <tr>
-      <td><code>GET&nbsp;/structuresets/:id/rois/:tag</code></td>
-      <td>Stream data for an ROI.</td>
-      <td>:x:&nbsp;Not&nbsp;Implemented</td>
+      <td>Stream data for an ROI.<br>
+        <code>GET&nbsp;/structuresets/:id/rois/:tag</code></td>
+      <td>:heavy_check_mark:&nbsp;v0.6.0</td>
     </tr>
   </tbody>
 </table>
@@ -1024,59 +991,58 @@
 <table>
   <thead>
     <tr>
-      <th>Route</th>
-      <th>Description</th>
+      <th>Description/Route</th>
       <th>Status</th>
     </tr>
   </thead>
     <tr>
-      <td><code>POST&nbsp;/workspaces/:wid/structuresets/:id/draft</code></td>
-      <td>Create a structure set draft.</td>
+      <td>Create a structure set draft.<br>
+        <code>POST&nbsp;/workspaces/:wid/structuresets/:id/draft</code></td>
       <td>:heavy_check_mark:&nbsp;v0.6.0</td>
     </tr>
     <tr>
-      <td><code>GET&nbsp;/workspaces/:wid/structuresets/:id/draft/lock</code></td>
-      <td>Get a structure set draft lock.</td>
+      <td>Get a structure set draft lock.<br>
+        <code>GET&nbsp;/workspaces/:wid/structuresets/:id/draft/lock</code></td>
       <td>:heavy_check_mark:&nbsp;v0.6.0</td>
     </tr>
     <tr>
-      <td><code>PUT&nbsp;/workspaces/:wid/structuresets/:id/draft/lock/:lid</code></td>
-      <td>Renew a structure set draft lock.</td>
+      <td>Renew a structure set draft lock.<br>
+        <code>PUT&nbsp;/workspaces/:wid/structuresets/:id/draft/lock/:lid</code></td>
       <td>:heavy_check_mark:&nbsp;v0.6.0</td>
     </tr>
     <tr>
-      <td><code>DELETE&nbsp;/workspaces/:wid/structuresets/:id/draft/lock/:lid</code></td>
-      <td>Release a structure set draft lock.</td>
+      <td>Release a structure set draft lock.<br>
+        <code>DELETE&nbsp;/workspaces/:wid/structuresets/:id/draft/lock/:lid</code></td>
       <td>:heavy_check_mark:&nbsp;v0.6.0</td>
     </tr>
     <tr>
-      <td><code>POST&nbsp;/workspaces/:wid/structuresets/:id/draft/rois</code></td>
-      <td>Create a new draft ROI.</td>
+      <td>Create a new draft ROI.<br>
+        <code>POST&nbsp;/workspaces/:wid/structuresets/:id/draft/rois</code></td>
       <td>:heavy_check_mark:&nbsp;v0.6.0</td>
     </tr>
     <tr>
-      <td><code>PUT&nbsp;/workspaces/:wid/structuresets/:id/draft/rois/:rid</code></td>
-      <td>Update a draft ROI.</td>
+      <td>Update a draft ROI.<br>
+        <code>PUT&nbsp;/workspaces/:wid/structuresets/:id/draft/rois/:rid</code></td>
       <td>:heavy_check_mark:&nbsp;v0.6.0</td>
     </tr>
     <tr>
-      <td><code>PUT&nbsp;/workspaces/:wid/structuresets/:id/draft/rois/:rid/data</code></td>
-      <td>Update data for a draft ROI.</td>
+      <td>Update data for a draft ROI.<br>
+        <code>PUT&nbsp;/workspaces/:wid/structuresets/:id/draft/rois/:rid/data</code></td>
       <td>:heavy_check_mark:&nbsp;v0.6.0</td>
     </tr>
     <tr>
-      <td><code>DELETE&nbsp;/workspaces/:wid/structuresets/:id/draft/rois/:rid</code></td>
-      <td>Remove a draft ROI.</td>
+      <td>Remove a draft ROI.<br>
+        <code>DELETE&nbsp;/workspaces/:wid/structuresets/:id/draft/rois/:rid</code></td>
       <td>:heavy_check_mark:&nbsp;v0.6.0</td>
     </tr>
     <tr>
-      <td><code>POST&nbsp;/workspaces/:wid/structuresets/:id/draft/approve</code></td>
-      <td>Approve a structure set draft.</td>
+      <td>Approve a structure set draft.<br>
+        <code>POST&nbsp;/workspaces/:wid/structuresets/:id/draft/approve</code></td>
       <td>:heavy_check_mark:&nbsp;v0.6.0</td>
     </tr>
     <tr>
-      <td><code>POST&nbsp;/workspaces/:wid/structuresets/:id/draft/discard</code></td>
-      <td>Discard a structure set draft.</td>
+      <td>Discard a structure set draft.<br>
+        <code>POST&nbsp;/workspaces/:wid/structuresets/:id/draft/discard</code></td>
       <td>:heavy_check_mark:&nbsp;v0.6.0</td>
     </tr>
   </tbody>
@@ -1087,39 +1053,38 @@
 <table>
   <thead>
     <tr>
-      <th>Route</th>
-      <th>Description</th>
+      <th>Description/Route</th>
       <th>Status</th>
     </tr>
   </thead>
     <tr>
-      <td><code>GET&nbsp;/workspaces/:wid/structuresets/:id/versions</code></td>
-      <td>Query structure set versions.</td>
+      <td>Query structure set versions.<br>
+        <code>GET&nbsp;/workspaces/:wid/structuresets/:id/versions</code></td>
       <td>:heavy_check_mark:&nbsp;v0.6.0</td>
     </tr>
     <tr>
-      <td><code>GET&nbsp;/workspaces/:wid/structuresets/:id/versions/:vid/status</code></td>
-      <td>Get the status of a structure set version.</td>
+      <td>Get the status of a structure set version.<br>
+        <code>GET&nbsp;/workspaces/:wid/structuresets/:id/versions/:vid/status</code></td>
       <td>:heavy_check_mark:&nbsp;v0.6.0</td>
     </tr>
     <tr>
-      <td><code>GET&nbsp;/workspaces/:wid/structuresets/:id/versions/:vid/dicom</code></td>
-      <td>Stream structure set version DICOM file.</td>
+      <td>Stream structure set version DICOM file.<br>
+        <code>GET&nbsp;/workspaces/:wid/structuresets/:id/versions/:vid/dicom</code></td>
       <td>:heavy_check_mark:&nbsp;v0.6.0</td>
     </tr>
     <tr>
-      <td><code>PUT&nbsp;/workspaces/:wid/structuresets/:id/versions/:vid</code></td>
-      <td>Update a structure set version.</td>
+      <td>Update a structure set version.<br>
+        <code>PUT&nbsp;/workspaces/:wid/structuresets/:id/versions/:vid</code></td>
       <td>:heavy_check_mark:&nbsp;v0.6.0</td>
     </tr>
     <tr>
-      <td><code>DELETE&nbsp;/workspaces/:wid/structuresets/:id/versions/:vid</code></td>
-      <td>Delete a structure set version.</td>
+      <td>Delete a structure set version.<br>
+        <code>DELETE&nbsp;/workspaces/:wid/structuresets/:id/versions/:vid</code></td>
       <td>:heavy_check_mark:&nbsp;v0.6.0</td>
     </tr>
     <tr>
-      <td><code>POST&nbsp;/workspaces/:wid/structuresets/:id/approve/:vid</code></td>
-      <td>Revert to a structure set version.</td>
+      <td>Revert to a structure set version.<br>
+        <code>POST&nbsp;/workspaces/:wid/structuresets/:id/approve/:vid</code></td>
       <td>:heavy_check_mark:&nbsp;v0.6.0</td>
     </tr>
   </tbody>
@@ -1130,24 +1095,23 @@
 <table>
   <thead>
     <tr>
-      <th>Route</th>
-      <th>Description</th>
+      <th>Description/Route</th>
       <th>Status</th>
     </tr>
   </thead>
     <tr>
-      <td><code>GET&nbsp;/workspaces/:wid/plans/:id</code></td>
-      <td>Get a plan entity.</td>
+      <td>Get a plan entity.<br>
+        <code>GET&nbsp;/workspaces/:wid/plans/:id</code></td>
       <td>:heavy_check_mark:&nbsp;v0.2.0</td>
     </tr>
     <tr>
-      <td><code>GET&nbsp;/workspaces/:wid/plans/:id/dicom</code></td>
-      <td>Stream a DICOM plan.</td>
+      <td>Stream a DICOM plan.<br>
+        <code>GET&nbsp;/workspaces/:wid/plans/:id/dicom</code></td>
       <td>:heavy_check_mark:&nbsp;v0.2.0</td>
     </tr>
     <tr>
-      <td><code>GET&nbsp;/plans/:id/delivery/:tag</code></td>
-      <td>Get delivery information for a plan.</td>
+      <td>Get delivery information for a plan.<br>
+        <code>GET&nbsp;/plans/:id/delivery/:tag</code></td>
       <td>:x:&nbsp;Not&nbsp;Implemented</td>
     </tr>
   </tbody>
@@ -1158,29 +1122,28 @@
 <table>
   <thead>
     <tr>
-      <th>Route</th>
-      <th>Description</th>
+      <th>Description/Route</th>
       <th>Status</th>
     </tr>
   </thead>
     <tr>
-      <td><code>GET&nbsp;/workspaces/:wid/doses/:id</code></td>
-      <td>Get a dose entity.</td>
+      <td>Get a dose entity.<br>
+        <code>GET&nbsp;/workspaces/:wid/doses/:id</code></td>
       <td>:heavy_check_mark:&nbsp;v0.2.0</td>
     </tr>
     <tr>
-      <td><code>GET&nbsp;/workspaces/:wid/doses/:id/dicom</code></td>
-      <td>Stream a DICOM dose.</td>
+      <td>Stream a DICOM dose.<br>
+        <code>GET&nbsp;/workspaces/:wid/doses/:id/dicom</code></td>
       <td>:heavy_check_mark:&nbsp;v0.2.0</td>
     </tr>
     <tr>
-      <td><code>GET&nbsp;/doses/:id/analysis/:tag</code></td>
-      <td>Get analysis information for a dose.</td>
+      <td>Get analysis information for a dose.<br>
+        <code>GET&nbsp;/doses/:id/analysis/:tag</code></td>
       <td>:x:&nbsp;Not&nbsp;Implemented</td>
     </tr>
     <tr>
-      <td><code>GET&nbsp;/doses/:id/slices/:tag</code></td>
-      <td>Get slice data for a dose.</td>
+      <td>Get slice data for a dose.<br>
+        <code>GET&nbsp;/doses/:id/slices/:tag</code></td>
       <td>:x:&nbsp;Not&nbsp;Implemented</td>
     </tr>
   </tbody>
@@ -1191,19 +1154,18 @@
 <table>
   <thead>
     <tr>
-      <th>Route</th>
-      <th>Description</th>
+      <th>Description/Route</th>
       <th>Status</th>
     </tr>
   </thead>
     <tr>
-      <td><code>GET&nbsp;/workspaces/:wid/doses/:id/metrics</code></td>
-      <td>Query metrics for a dose.</td>
+      <td>Query metrics for a dose.<br>
+        <code>GET&nbsp;/workspaces/:wid/doses/:id/metrics</code></td>
       <td>:x:&nbsp;Not&nbsp;Implemented</td>
     </tr>
     <tr>
-      <td><code>PUT&nbsp;/workspaces/:wid/doses/:id/metrics</code></td>
-      <td>Update metrics for a dose.</td>
+      <td>Update metrics for a dose.<br>
+        <code>PUT&nbsp;/workspaces/:wid/doses/:id/metrics</code></td>
       <td>:x:&nbsp;Not&nbsp;Implemented</td>
     </tr>
   </tbody>
