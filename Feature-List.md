@@ -145,6 +145,11 @@
         <code>PUT&nbsp;/users/:id</code></td>
       <td>:heavy_check_mark:&nbsp;v0.1.0</td>
     </tr>
+    <tr>
+      <td>Gets the current user's session.<br>
+        <code>GET&nbsp;/user</code></td>
+      <td>:heavy_check_mark:&nbsp;v0.8.0</td>
+    </tr>
   </tbody>
 </table>
 
@@ -199,27 +204,27 @@
     <tr>
       <td>Create an organization scorecard template.<br>
         <code>POST&nbsp;/metrics/templates</code></td>
-      <td>:x:&nbsp;Not&nbsp;Implemented</td>
+      <td>:heavy_check_mark:&nbsp;v0.8.0</td>
     </tr>
     <tr>
       <td>Query organization scorecard templates.<br>
         <code>GET&nbsp;/metrics/templates</code></td>
-      <td>:x:&nbsp;Not&nbsp;Implemented</td>
+      <td>:heavy_check_mark:&nbsp;v0.8.0</td>
     </tr>
     <tr>
       <td>Get an organization scorecard template.<br>
         <code>GET&nbsp;/metrics/templates/:msid</code></td>
-      <td>:x:&nbsp;Not&nbsp;Implemented</td>
+      <td>:heavy_check_mark:&nbsp;v0.8.0</td>
     </tr>
     <tr>
       <td>Delete an organization scorecard template.<br>
         <code>DELETE&nbsp;/metrics/templates/:msid</code></td>
-      <td>:x:&nbsp;Not&nbsp;Implemented</td>
+      <td>:heavy_check_mark:&nbsp;v0.8.0</td>
     </tr>
     <tr>
       <td>Updates an organization scorecard template.<br>
         <code>PUT&nbsp;/metrics/templates/:msid</code></td>
-      <td>:x:&nbsp;Not&nbsp;Implemented</td>
+      <td>:heavy_check_mark:&nbsp;v0.8.0</td>
     </tr>
   </tbody>
 </table>
@@ -890,7 +895,7 @@
     <tr>
       <td>Delete an entity.<br>
         <code>DELETE&nbsp;/workspaces/:wid/entities/:id</code></td>
-      <td>:x:&nbsp;Not&nbsp;Implemented</td>
+      <td>:heavy_check_mark:&nbsp;v0.8.0</td>
     </tr>
     <tr>
       <td>Update a batch of patients.<br>
