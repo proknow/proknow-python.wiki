@@ -959,7 +959,7 @@
     <tr>
       <td>Stream data for a DICOM image.<br>
         <code>GET&nbsp;/imagesets/:id/images/:tag</code></td>
-      <td>:x:&nbsp;Not&nbsp;Implemented</td>
+      <td>:heavy_check_mark:&nbsp;v0.10.0</td>
     </tr>
   </tbody>
 </table>
@@ -1149,7 +1149,7 @@
     <tr>
       <td>Get slice data for a dose.<br>
         <code>GET&nbsp;/doses/:id/slices/:tag</code></td>
-      <td>:x:&nbsp;Not&nbsp;Implemented</td>
+      <td>:heavy_check_mark:&nbsp;v0.10.0</td>
     </tr>
   </tbody>
 </table>
