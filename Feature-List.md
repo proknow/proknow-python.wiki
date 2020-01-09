@@ -19,6 +19,7 @@
   - [Collection Scorecards](#collection-scorecards)
 - [Patients](#patients)
   - [Core](#core-1)
+  - [Patient Tasks](#patient-tasks)
   - [Patient Checklists](#patient-checklists)
   - [Patient Checklist Items](#patient-checklist-items)
   - [Patient Notes](#patient-notes)
@@ -638,6 +639,38 @@
       <td>Move a patient.<br>
         <code>POST&nbsp;/workspaces/:wid/patients/:id/move</code></td>
       <td>:x:&nbsp;Not&nbsp;Implemented</td>
+    </tr>
+  </tbody>
+</table>
+
+## Patient Tasks
+
+<table>
+  <thead>
+    <tr>
+      <th>Description/Route</th>
+      <th>Status</th>
+    </tr>
+  </thead>
+    <tr>
+      <td>Create a patient task.<br>
+        <code>POST&nbsp;/workspaces/:wid/patients/:id/tasks</code></td>
+      <td>:heavy_check_mark:&nbsp;v0.13.0</td>
+    </tr>
+    <tr>
+      <td>Query patient tasks.<br>
+        <code>GET&nbsp;/workspaces/:wid/patients/:id/tasks</code></td>
+      <td>:heavy_check_mark:&nbsp;v0.13.0</td>
+    </tr>
+    <tr>
+      <td>Get a patient task.<br>
+        <code>GET&nbsp;/workspaces/:wid/patients/:id/tasks/:tid</code></td>
+      <td>:heavy_check_mark:&nbsp;v0.13.0</td>
+    </tr>
+    <tr>
+      <td>Delete (i.e., hide) a patient task.<br>
+        <code>DELETE&nbsp;/workspaces/:wid/patients/:id/tasks/:tid</code></td>
+      <td>:heavy_check_mark:&nbsp;v0.13.0</td>
     </tr>
   </tbody>
 </table>
