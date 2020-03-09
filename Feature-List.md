@@ -1009,7 +1009,7 @@
     <tr>
       <td>Create a structure set.<br>
         <code>POST&nbsp;/workspaces/:wid/structuresets</code></td>
-      <td>:x:&nbsp;Not&nbsp;Implemented</td>
+      <td>:heavy_check_mark:&nbsp;v0.14.0</td>
     </tr>
     <tr>
       <td>Get a structure set.<br>
