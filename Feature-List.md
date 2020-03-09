@@ -1177,7 +1177,7 @@
     <tr>
       <td>Get analysis information for a dose.<br>
         <code>GET&nbsp;/doses/:id/analysis/:tag</code></td>
-      <td>:x:&nbsp;Not&nbsp;Implemented</td>
+      <td>:heavy_check_mark:&nbsp;v0.15.0</td>
     </tr>
     <tr>
       <td>Get slice data for a dose.<br>
