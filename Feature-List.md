@@ -918,7 +918,7 @@
     <tr>
       <td>Update an entity.<br>
         <code>PUT&nbsp;/workspaces/:wid/entities/:id</code></td>
-      <td>:x:&nbsp;Not&nbsp;Implemented</td>
+      <td>:heavy_check_mark:&nbsp;v0.12.0</td>
     </tr>
     <tr>
       <td>Update an entity parent.<br>
@@ -931,7 +931,7 @@
       <td>:heavy_check_mark:&nbsp;v0.8.0</td>
     </tr>
     <tr>
-      <td>Update a batch of patients.<br>
+      <td>Update a batch of entities.<br>
         <code>PATCH&nbsp;/workspaces/:wid/entities</code></td>
       <td>:x:&nbsp;Not&nbsp;Implemented</td>
     </tr>
