@@ -27,6 +27,7 @@
   - [Patient Copies](#patient-copies)
   - [Studies](#studies)
 - [Uploads](#uploads)
+- [SROs](#sros)
 - [Entities](#entities)
   - [Core](#core-2)
   - [Entity Scorecards](#entity-scorecards)
@@ -900,6 +901,48 @@
       <td>Post an upload chunk.<br>
         <code>POST&nbsp;/uploads/chunks</code></td>
       <td>:heavy_check_mark:&nbsp;v0.3.0</td>
+    </tr>
+  </tbody>
+</table>
+
+# SROs
+
+<table>
+  <thead>
+    <tr>
+      <th>Description/Route</th>
+      <th>Status</th>
+    </tr>
+  </thead>
+    <tr>
+      <td>Create an SRO.<br>
+        <code>POST&nbsp;/workspaces/:wid/sros</code></td>
+      <td>:x:&nbsp;Not&nbsp;Implemented</td>
+    </tr>
+    <tr>
+      <td>Get an SRO.<br>
+        <code>GET&nbsp;/workspaces/:wid/sros/:id</code></td>
+      <td>:x:&nbsp;Not&nbsp;Implemented</td>
+    </tr>
+    <tr>
+      <td>Delete an SRO.<br>
+        <code>DELETE&nbsp;/workspaces/:wid/sros/:id</code></td>
+      <td>:x:&nbsp;Not&nbsp;Implemented</td>
+    </tr>
+    <tr>
+      <td>Update an SRO.<br>
+        <code>PUT&nbsp;/workspaces/:wid/sros/:id</code></td>
+      <td>:x:&nbsp;Not&nbsp;Implemented</td>
+    </tr>
+    <tr>
+      <td>Get the status of an SRO.<br>
+        <code>GET&nbsp;/workspaces/:wid/sros/:id/status</code></td>
+      <td>:x:&nbsp;Not&nbsp;Implemented</td>
+    </tr>
+    <tr>
+      <td>Stream a DICOM SRO.<br>
+        <code>GET&nbsp;/uploads/chunks</code></td>
+      <td>:x:&nbsp;Not&nbsp;Implemented</td>
     </tr>
   </tbody>
 </table>
