@@ -941,7 +941,7 @@
     </tr>
     <tr>
       <td>Stream a DICOM SRO.<br>
-        <code>GET&nbsp;/uploads/chunks</code></td>
+        <code>GET&nbsp;/workspaces/:wid/sros/:id/dicom</code></td>
       <td>:x:&nbsp;Not&nbsp;Implemented</td>
     </tr>
   </tbody>
