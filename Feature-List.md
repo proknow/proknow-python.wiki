@@ -966,7 +966,7 @@
     <tr>
       <td>Update an entity parent.<br>
         <code>PUT&nbsp;/workspaces/:wid/entities/:id/parent/:pid</code></td>
-      <td>:x:&nbsp;Not&nbsp;Implemented</td>
+      <td>:heavy_check_mark:&nbsp;v0.16.0</td>
     </tr>
     <tr>
       <td>Delete an entity.<br>
@@ -976,7 +976,7 @@
     <tr>
       <td>Update a batch of entities.<br>
         <code>PATCH&nbsp;/workspaces/:wid/entities</code></td>
-      <td>:x:&nbsp;Not&nbsp;Implemented</td>
+      <td>:heavy_check_mark:&nbsp;v0.16.0</td>
     </tr>
   </tbody>
 </table>
@@ -1193,7 +1193,7 @@
     <tr>
       <td>Get delivery information for a plan.<br>
         <code>GET&nbsp;/plans/:id/delivery/:tag</code></td>
-      <td>:x:&nbsp;Not&nbsp;Implemented</td>
+      <td>:heavy_check_mark:&nbsp;v0.16.0</td>
     </tr>
   </tbody>
 </table>
@@ -1242,12 +1242,12 @@
     <tr>
       <td>Query metrics for a dose.<br>
         <code>GET&nbsp;/workspaces/:wid/doses/:id/metrics</code></td>
-      <td>:x:&nbsp;Not&nbsp;Implemented</td>
+      <td>:heavy_check_mark:&nbsp;v0.16.0</td>
     </tr>
     <tr>
       <td>Update metrics for a dose.<br>
         <code>PUT&nbsp;/workspaces/:wid/doses/:id/metrics</code></td>
-      <td>:x:&nbsp;Not&nbsp;Implemented</td>
+      <td>:heavy_check_mark:&nbsp;v0.16.0</td>
     </tr>
   </tbody>
 </table>
