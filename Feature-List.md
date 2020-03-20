@@ -454,6 +454,16 @@
         <code>GET&nbsp;/collections/:id/rois/patients</code></td>
       <td>:x:&nbsp;Not&nbsp;Implemented</td>
     </tr>
+    <tr>
+      <td>Query analysis ROIs configured for a collection.<br>
+        <code>GET&nbsp;/collections/:id/rois/analysis</code></td>
+      <td>:x:&nbsp;Not&nbsp;Implemented</td>
+    </tr>
+    <tr>
+      <td>Adds analysis ROIs for a collection.<br>
+        <code>PUT&nbsp;/collections/:id/rois/analysis</code></td>
+      <td>:x:&nbsp;Not&nbsp;Implemented</td>
+    </tr>
   </tbody>
 </table>
 
