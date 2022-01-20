@@ -21,7 +21,7 @@ $ git push
    - Switch the target to `master`
    - Use the same version number that you used in step 1 for the tag and the release title.
    - For the release description, copy the release notes from `docs/changelog.rst` in the repo.
-4. Execute the following command from the project root directory.
+4. Execute the following command from the project root directory outside your virtual environment. Make sure you have `wheel` and `twine` installed.
 ```
 rm -rf dist build */*.egg-info *.egg-info
 python3 setup.py bdist_wheel --universal
