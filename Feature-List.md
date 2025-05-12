@@ -1,3 +1,5 @@
+This page is no longer maintained. Please visit https://proknow-python.readthedocs.io/en/latest/usage.html#feature-list instead.
+
 :x: - Not Implemented
 :heavy_check_mark: - Implemented
 
